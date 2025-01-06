@@ -1,0 +1,26 @@
+
+***
+Extract most recent Minecraft textures from most recent installed version from  
+>...\AppData\Roaming\.minecraft\versions
+
+Location for block textures:  
+>...AppData\Roaming\.minecraft\resourcepacks\Potateau\assets\minecraft\textures\block
+
+See https://shaderlabs.org/wiki/LabPBR_Material_Standard for standards.  
+Adding a new normal map:  
+&nbsp;&nbsp;&nbsp;&nbsp;Get vanilla texture from Minecraft file  
+&nbsp;&nbsp;&nbsp;&nbsp;Open with GIMP  
+&nbsp;&nbsp;&nbsp;&nbsp;Add alpha channel by Right click layer>Add Alpha Channel  
+&nbsp;&nbsp;&nbsp;&nbsp;Remove color by using Colors>Saturation  
+&nbsp;&nbsp;&nbsp;&nbsp;Use Colors>Color to Alpha  
+&nbsp;&nbsp;&nbsp;&nbsp;Create Normal Map using Filters>Map>normalmap...  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Settings  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Filter: 3x3  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Minimum Z: 0  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Scale: 1.0  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Height source: Alpha  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alpha Channel: Height  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Conversion: none  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DU/DV map: none  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contrast: 0 (greyed out)  
+&nbsp;&nbsp;&nbsp;&nbsp;Save as blockfilename_n.png  
