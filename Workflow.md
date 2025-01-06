@@ -1,4 +1,4 @@
-Extract most recent Minecraft textures from most recent installed version
+Extract most recent Minecraft textures from most recent installed version from ...\AppData\Roaming\.minecraft\versions
 
 Location for block textures:
 	Potateau\assets\minecraft\textures\block
