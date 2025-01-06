@@ -1,3 +1,5 @@
+
+***
 Extract most recent Minecraft textures from most recent installed version from  
 >...\AppData\Roaming\.minecraft\versions
 
@@ -8,7 +10,7 @@ See https://shaderlabs.org/wiki/LabPBR_Material_Standard for standards.
 Adding a new normal map:  
 Get vanilla texture from Minecraft file  
 Open with GIMP  
-	Add alpha channel by Right click layer>Add Alpha Channel  
+*Add alpha channel by Right click layer>Add Alpha Channel  
 	Remove color by using Colors>Saturation  
 	Use Colors>Color to Alpha  
         Create Normal Map using Filters>Map>normalmap...  
@@ -22,4 +24,3 @@ Open with GIMP
 			DU/DV map: none  
 			Contrast: 0 (greyed out)  
 	Save as blockfilename_n.png  
-	
