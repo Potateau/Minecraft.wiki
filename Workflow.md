@@ -6,8 +6,8 @@ Location for block textures:
 
 See https://shaderlabs.org/wiki/LabPBR_Material_Standard for standards.
 Adding a new normal map:
->Get vanilla texture from Minecraft file
->Open with GIMP
+Get vanilla texture from Minecraft file
+Open with GIMP
 	Add alpha channel by Right click layer>Add Alpha Channel
 	Remove color by using Colors>Saturation
 	Use Colors>Color to Alpha
