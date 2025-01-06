@@ -1,7 +1,8 @@
-Extract most recent Minecraft textures from most recent installed version from ...\AppData\Roaming\.minecraft\versions
+Extract most recent Minecraft textures from most recent installed version from  
+>...\AppData\Roaming\.minecraft\versions
 
-Location for block textures:
-	AppData\Roaming\.minecraft\resourcepacks\Potateau\assets\minecraft\textures\block
+Location for block textures:  
+>...AppData\Roaming\.minecraft\resourcepacks\Potateau\assets\minecraft\textures\block
 
 See https://shaderlabs.org/wiki/LabPBR_Material_Standard for standards.
 Adding a new normal map:
