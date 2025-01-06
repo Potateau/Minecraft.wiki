@@ -11,8 +11,8 @@ Adding a new normal map:
 	Add alpha channel by Right click layer>Add Alpha Channel
 	Remove color by using Colors>Saturation
 	Use Colors>Color to Alpha
->Create Normal Map using Filters>Map>normalmap...
->>Settings
+        Create Normal Map using Filters>Map>normalmap...
+                Settings
 			Filter: 3x3
 			Minimum Z: 0
 			Scale: 1.0
