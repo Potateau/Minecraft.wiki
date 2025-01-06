@@ -23,4 +23,4 @@ Adding a new normal map:
 >>Conversion: none  
 >>DU/DV map: none  
 >>Contrast: 0 (greyed out)  
->Save as blockfilename_n.png  
+Save as blockfilename_n.png  
